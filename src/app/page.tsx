@@ -20,8 +20,8 @@ export default function Home() {
                 <span className="text-blue-500">Diretor de Projetos</span>
               </h1>
               <p className="text-lg md:text-xl text-zinc-400 leading-relaxed">
-                Estudante de Sistemas de Informação na **UFES**. Desenvolvo sistemas 
-                críticos como o **AquaMap** e controle de reagentes, unindo rigor técnico em **.NET/C#** com gestão ágil de projetos na **Cinética Jr**.
+                Estudante de Sistemas de Informação na UFES. Desenvolvo sistemas 
+                críticos como o AquaMap e controle de reagentes, unindo rigor técnico em .NET/C# com gestão ágil de projetos na Cinética Jr.
               </p>
               
               {/* BLOCO DE CONTATOS NA HERO SECTION */}
